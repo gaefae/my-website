@@ -1,0 +1,234 @@
+/* Basic resets and typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Inter', sans-serif;
+  color: #222;
+  line-height: 1.6;
+  background-color: #fafafa;
+}
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 0.5rem;
+}
+h1.logo {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Layout */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.site-header {
+  background-color: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 1rem 0;
+}
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+.main-nav a {
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.main-nav a:hover {
+  color: #6f42c1;
+}
+
+.hero {
+  background-image: linear-gradient(135deg, #e6e2f0, #f5f2fc);
+  padding: 4rem 0;
+  text-align: center;
+}
+.hero h2 {
+  font-size: 2.4rem;
+  color: #44335b;
+  margin-bottom: 1rem;
+}
+.tagline {
+  font-size: 1.2rem;
+  color: #6f42c1;
+  margin-bottom: 2rem;
+}
+.cta-button {
+  background-color: #6f42c1;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+.cta-button:hover {
+  background-color: #5a3798;
+}
+
+.features {
+  padding: 3rem 0;
+  background-color: #fff;
+}
+.features h3 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #44335b;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+.feature {
+  background-color: #f8f6fa;
+  padding: 1.5rem;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.feature h4 {
+  color: #6f42c1;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-overview {
+  padding: 2rem 0;
+  background-color: #fafafa;
+  text-align: center;
+  color: #555;
+}
+.pricing-overview h3 {
+  color: #44335b;
+  margin-bottom: 1rem;
+}
+
+.callout {
+  background-color: #e6e2f0;
+  padding: 3rem 0;
+  text-align: center;
+}
+.callout h3 {
+  color: #44335b;
+  margin-bottom: 1rem;
+}
+.callout p {
+  margin-bottom: 1.5rem;
+  color: #555;
+}
+
+.site-footer {
+  background-color: #fff;
+  border-top: 1px solid #e5e5e5;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  color: #666;
+  text-align: center;
+}
+.site-footer small {
+  display: block;
+  margin-top: 0.5rem;
+}
+
+/* Generic form styles */
+form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+form select, form input[type="text"], form input[type="number"], form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+form input[type="color"] {
+  padding: 0;
+  border: none;
+  width: 3rem;
+  height: 2rem;
+  margin-bottom: 1rem;
+}
+.form-section {
+  margin-bottom: 1.5rem;
+}
+
+/* Customiser-specific */
+.customiser-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.options-panel {
+  flex: 1 1 300px;
+  max-width: 400px;
+}
+
+.preview-panel {
+  flex: 1 1 300px;
+  max-width: 400px;
+  background-color: #f8f6fa;
+  border-radius: 6px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+#inhaler-preview {
+  width: 160px;
+  height: 280px;
+  border-radius: 20px;
+  background-color: #d1c2e0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+#inhaler-label {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  white-space: nowrap;
+}
+
+.price-display {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #6f42c1;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+  .customiser-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .options-panel, .preview-panel {
+    max-width: none;
+  }
+}
